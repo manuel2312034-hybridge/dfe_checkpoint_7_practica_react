@@ -1,11 +1,10 @@
 import { Button } from "./components/Button";
+import Counter from "./components/Counter.tsx";
 
 function App() {
     return (
         <div>
-            <Button rounded={true}>Este botón esta redondeado</Button>
-            <Button variant="outline">Botón default</Button>
-            <Button variant="destructive" rounded={false}>Botón sin redondeo</Button>
+            <Counter/>
         </div>
     );
 }
