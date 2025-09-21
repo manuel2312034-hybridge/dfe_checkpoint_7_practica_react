@@ -1,10 +1,9 @@
-import PasswordField from "./components/PasswordField.tsx";
-
+import Starships from "./components/StarShips.tsx";
 
 function App() {
     return (
         <div>
-            <PasswordField/>
+            <Starships/>
         </div>
     );
 }
