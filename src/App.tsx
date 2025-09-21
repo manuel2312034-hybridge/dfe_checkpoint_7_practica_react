@@ -1,10 +1,10 @@
-import { Button } from "./components/Button";
-import Counter from "./components/Counter.tsx";
+import PasswordField from "./components/PasswordField.tsx";
+
 
 function App() {
     return (
         <div>
-            <Counter/>
+            <PasswordField/>
         </div>
     );
 }
