@@ -34,6 +34,14 @@ export default function Starships() {
         );
     }
 
+    if (error) {
+        return (
+            <div className="min-h-screen bg-gray-900 text-white p-4 md:p-8 flex items-center justify-center">
+                <p className="text-yellow-400 font-semibold">{error}</p>
+            </div>
+        );
+    }
+
     return (
         <div className="min-h-screen bg-gray-900 text-white p-4 md:p-8">
             <h1 className="text-3xl font-bold mb-8 text-yellow-400 text-center">
